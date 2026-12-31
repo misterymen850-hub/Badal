@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Badal Khandait | Video Editor & Motion Designer</title>
+<meta name="claude:search" content="A dark, neon portfolio website for video editor Badal Khandait. Visitors browse and preview projects, see skills and services, and find contact buttons. It has a cinematic editing-timeline hero and animated video previews.">
+<meta name="description" content="Badal Khandait: video editor, motion graphics designer and creative visual artist. Cinematic editing, typography, Reels and visual effects.">
+<meta property="og:title" content="Badal Khandait | Video Editor & Motion Designer">
+<meta property="og:description" content="Cinematic editing, motion graphics and creative typography.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Badal Khandait","jobTitle":"Video Editor and Motion Graphics Designer"}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css">
+<style>
+:root{--bg:#020207;--tx:#f3f4ff;--mu:#a3a8c3;--blue:#3b6bff;--vio:#9b5cff;--cy:#22e4ff;--line:rgba(160,175,255,.16);--disp:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.wrap{width:min(1180px,100% - 40px);margin:auto}
+section{padding:clamp(72px,11vw,150px) 0;position:relative}
+h2{font:900 clamp(48px,8vw,104px)/.92 var(--disp);margin-bottom:36px;text-wrap:balance}
+.glass{background:linear-gradient(145deg,rgba(120,130,255,.10),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border-radius:99px;border:1px solid var(--line);font-weight:700;transition:box-shadow .3s,transform .3s,border-color .3s}
+.btn:hover{transform:translateY(-2px);border-color:var(--cy);box-shadow:0 0 30px rgba(34,228,255,.3)}
+.btn.main{background:linear-gradient(100deg,var(--blue),var(--vio));border-color:transparent}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(2,2,7,.65);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:900 26px var(--disp)}
+nav{display:flex;gap:30px;font-weight:600;font-size:14px;color:var(--mu)}
+nav a{padding:6px 0;border-bottom:2px solid transparent}nav a:hover,nav a.on{color:var(--tx);border-color:var(--cy)}
+#burger{display:none;width:44px;height:44px}
+#burger i{display:block;width:24px;height:2px;background:var(--tx);margin:6px auto;transition:.3s}
+#burger[aria-expanded=true] i:first-child{transform:translateY(4px) rotate(45deg)}
+#burger[aria-expanded=true] i:last-child{transform:translateY(-4px) rotate(-45deg)}
+#prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--blue),var(--vio),var(--cy))}
+@media(max-width:760px){#burger{display:block}nav{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:6px;padding:20px 24px 28px;background:#05050e;border-bottom:1px solid var(--line);font:900 38px var(--disp);visibility:hidden;opacity:0;transform:translateY(-10px);transition:.3s}nav.open{visibility:visible;opacity:1;transform:none}nav a{align-self:flex-start}}
+#wipe{position:fixed;inset:0;z-index:45;pointer-events:none;background:linear-gradient(100deg,transparent 15%,rgba(59,107,255,.5),rgba(155,92,255,.65),rgba(34,228,255,.5),transparent 85%);transform:translateX(-110%)}
+#wipe.go{animation:wipe .7s ease-in-out}@keyframes wipe{to{transform:translateX(110%)}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#home">BADAL KHANDAIT</a>
+    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <nav id="menu"><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#skills">Skills</a><a href="#services">What I Do</a><a href="#contact">Contact</a></nav>
+  </div>
+  <div id="prog"></div>
+</header>
+<div id="wipe"></div>
+
+<main>
+<style>
+#home{min-height:100vh;min-height:100svh;padding:110px 0 36px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;overflow:hidden}
+#streaks{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+h1{font:900 clamp(76px,19vw,250px)/.84 var(--disp);margin-bottom:24px}
+h1 span{display:block;overflow:hidden;white-space:nowrap}
+h1{filter:drop-shadow(0 0 32px rgba(125,95,255,.55))}
+h1 b{vertical-align:top}
+h1 b{display:inline-block;font-weight:900;animation:up 1s cubic-bezier(.16,1,.3,1) backwards}
+@keyframes up{from{transform:translateY(105%)}}
+.role{font-weight:700;font-size:clamp(16px,2.2vw,24px);color:var(--cy)}
+.intro{max-width:560px;color:var(--mu);margin:12px 0 28px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.tl{padding:14px 16px;font-size:12px;color:var(--mu);user-select:none}
+.tlh{display:flex;justify-content:space-between;margin-bottom:10px;font-variant-numeric:tabular-nums}
+.tracks{position:relative;display:grid;gap:6px;cursor:ew-resize;touch-action:pan-y}
+.tr{display:flex;gap:4px;height:22px}
+.tr i{border-radius:5px;flex:var(--f);background:var(--c);opacity:.75}
+.wave{height:30px;gap:2px;align-items:center}.wave i{flex:1;background:var(--cy);opacity:.45;border-radius:2px}
+#head{position:absolute;top:-6px;bottom:-4px;left:0;width:2px;background:#fff;box-shadow:0 0 14px 3px var(--cy)}
+#head::before{content:'';position:absolute;top:-3px;left:-5px;border:6px solid transparent;border-top-color:#fff}
+</style>
+<section id="home">
+  <canvas id="streaks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1 aria-label="BADAL KHANDAIT"><span aria-hidden="true">BADAL</span><span aria-hidden="true">KHANDAIT</span></h1>
+    <p class="role">Video Editor | Motion Graphics Designer | Creative Visual Artist</p>
+    <p class="intro">I transform ordinary clips into cinematic visual experiences through creative editing, motion graphics and typography.</p>
+    <div class="cta"><a class="btn main" href="#portfolio">Watch my work</a><a class="btn" href="#contact">Start a project</a></div>
+  </div>
+  <div class="wrap"><div class="tl glass" aria-hidden="true">
+    <div class="tlh"><span>badal_showreel</span><span id="tc">00:00:00:00</span></div>
+    <div class="tracks" id="tracks">
+      <div class="tr"><i style="--f:2;--c:var(--vio)"></i><i style="--f:1;--c:transparent"></i><i style="--f:3;--c:var(--vio)"></i><i style="--f:2;--c:transparent"></i></div>
+      <div class="tr"><i style="--f:3;--c:var(--blue)"></i><i style="--f:2;--c:#5a3ee0"></i><i style="--f:4;--c:var(--blue)"></i><i style="--f:1;--c:#5a3ee0"></i><i style="--f:2;--c:var(--blue)"></i></div>
+      <div class="tr wave" id="wave"></div>
+      <div id="head"></div>
+    </div>
+  </div></div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.about p{font-size:clamp(18px,2.2vw,25px);line-height:1.65;padding:36px}
+.about h2{margin:0}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:28px}.about p{padding:24px}}
+</style>
+<section id="about"><div class="wrap about">
+  <h2 class="rv">About Me</h2>
+  <p class="glass rv">I'm Badal Khandait, a passionate video editor specializing in cinematic editing, motion graphics and creative typography. I love transforming raw footage into visually engaging stories with smooth transitions, creative effects and professional-looking visuals.</p>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filters button{padding:8px 18px;border:1px solid var(--line);border-radius:99px;font-size:14px;font-weight:600;color:var(--mu)}
+.filters button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--line);aspect-ratio:4/3;text-align:left;background:#070712;transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:first-child{grid-column:1/-1;aspect-ratio:21/9}
+.card:hover{border-color:var(--vio);box-shadow:0 20px 60px -15px rgba(155,92,255,.6)}
+.card canvas,.card video,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .info{position:absolute;inset:auto 0 0;padding:50px 22px 18px;background:linear-gradient(transparent,rgba(0,0,0,.92));display:flex;justify-content:space-between;align-items:end;gap:12px}
+.card h3{font:900 clamp(28px,3.4vw,44px)/1 var(--disp)}.card small{color:var(--cy);font-weight:600}
+.play{flex:none;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center}
+.play::after{content:'';border-left:13px solid #fff;border-block:8px solid transparent;margin-left:4px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.card:first-child{aspect-ratio:4/3}}
+</style>
+<section id="portfolio"><div class="wrap">
+  <h2 class="rv">My Portfolio</h2>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:40px}
+.app{padding:30px 16px;text-align:center;font:700 26px var(--disp)}
+.app svg{display:block;margin:0 auto 14px;width:70px;height:70px;padding:17px;border-radius:20px;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;background:linear-gradient(140deg,var(--g),#0a0a20);box-shadow:0 0 36px var(--g)}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips li{list-style:none;padding:12px 22px;border-radius:12px;border:1px solid var(--line);border-left:4px solid var(--cy);background:rgba(59,107,255,.09);font-weight:600}
+@media(max-width:600px){.apps{gap:10px}.app{padding:20px 6px;font-size:18px}.app svg{width:54px;height:54px;padding:13px}}
+</style>
+<section id="skills"><div class="wrap">
+  <h2 class="rv">My Skills</h2>
+  <div class="apps">
+    <div class="app glass rv" style="--g:#1597b8"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="3"/><circle cx="6" cy="17" r="3"/><path d="M8.5 9 20 17M8.5 15 20 7"/></svg>CapCut</div>
+    <div class="app glass rv" style="--g:#7b3fe4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l8 8-8 8-8-8zM1 12h3M20 12h3"/></svg>Alight Motion</div>
+    <div class="app glass rv" style="--g:#2f55e8"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="12" r="2.5"/><circle cx="5" cy="18" r="2.5"/><path d="M7.5 6c6 0 4 6 9 6M7.5 18c6 0 4-6 9-6"/></svg>Node Video</div>
+  </div>
+  <ul class="chips rv"><li>Cinematic Video Editing</li><li>Motion Graphics</li><li>Typography Animation</li><li>Smooth Transitions</li><li>Color Grading</li><li>Visual Effects</li><li>Beat Sync Editing</li></ul>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc article{padding:30px;position:relative;overflow:hidden;--x:50%;--y:0%}
+.svc article::before{content:'';position:absolute;inset:0;background:radial-gradient(260px at var(--x) var(--y),rgba(120,90,255,.28),transparent);opacity:0;transition:opacity .3s}
+.svc article:hover::before{opacity:1}
+.svc h3{font:900 34px/1 var(--disp);margin-bottom:12px;position:relative}.svc p{color:var(--mu);position:relative}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}@media(max-width:600px){.svc{grid-template-columns:1fr}}
+</style>
+<section id="services"><div class="wrap">
+  <h2 class="rv">What I Do</h2>
+  <div class="svc">
+    <article class="glass rv"><h3>Cinematic Editing</h3><p>Raw footage shaped into a story with pacing, framing and color.</p></article>
+    <article class="glass rv"><h3>Motion Graphics</h3><p>Animated shapes, titles and overlays that bring a video to life.</p></article>
+    <article class="glass rv"><h3>Typography Animation</h3><p>Kinetic text that makes your message easy to feel and remember.</p></article>
+    <article class="glass rv"><h3>Instagram Reels Editing</h3><p>Vertical edits with a strong opening and clean captions.</p></article>
+    <article class="glass rv"><h3>Creative Video Effects</h3><p>Glows, glitches and transitions used where they add impact.</p></article>
+    <article class="glass rv"><h3>Music Beat Sync</h3><p>Cuts and motion timed to land exactly on the beat.</p></article>
+  </div>
+</div></section>
+
+<style>
+.contact{text-align:center;padding:clamp(40px,7vw,90px) 24px;background:radial-gradient(ellipse at 50% 120%,rgba(120,70,255,.45),transparent 65%)}
+.contact h2{margin-bottom:20px}.contact p{color:var(--mu);margin-bottom:32px}
+.contact .cta{justify-content:center;gap:16px}
+.contact h2{text-wrap:balance}
+.contact .desc{max-width:600px;margin:0 auto 30px;text-wrap:pretty}
+.contact .ask{font:900 clamp(28px,4vw,40px)/1.1 var(--disp);margin-bottom:24px;text-shadow:0 0 28px rgba(34,228,255,.7);text-wrap:balance}
+.contact .btn{min-width:200px;min-height:54px;justify-content:center}
+.contact .btn:not(.main):hover{box-shadow:0 0 34px rgba(155,92,255,.55),0 0 14px rgba(34,228,255,.35)}
+.contact .btn:hover{transform:translateY(-4px)}.contact .btn:active{transform:scale(.97)}
+.contact .btn svg,.contact .btn i{transition:transform .3s}.contact .btn:hover svg,.contact .btn:hover i{transform:scale(1.2) rotate(-6deg)}
+.contact .btn:not(.main){background:rgba(10,10,28,.65);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.contact .fa-whatsapp,.social .fa-whatsapp{font-size:21px}
+.contact svg,.social svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#mailrow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 12px;margin-top:28px;font-size:14px;color:var(--mu);overflow-wrap:anywhere}#mailrow button{color:var(--cy);font-weight:700;padding:6px 18px;border:1px solid var(--line);border-radius:99px;transition:box-shadow .3s,border-color .3s}#mailrow button:hover{border-color:var(--cy);box-shadow:0 0 20px rgba(34,228,255,.35)}
+@media(max-width:600px){.contact{padding:44px 18px}.contact h2{font-size:clamp(40px,12vw,56px)}.contact .cta{flex-direction:column}.contact .btn{width:100%}}
+</style>
+<section id="contact"><div class="wrap"><div class="contact glass rv">
+  <h2>Let's Create Something Amazing.</h2>
+  <p class="desc">Need professional video editing? I'm here to turn your raw footage into eye-catching cinematic visuals. Get in touch and let's create something amazing together.</p>
+  <h3 class="ask">Need an edit? Contact me today!</h3>
+  <div class="cta">
+    <a class="btn main" data-c="instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</a>
+    <a class="btn" data-c="email"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+    <a class="btn" data-c="whatsapp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a>
+  </div>
+  <div id="mailrow"><span id="mail"></span><button id="copy">Copy</button></div>
+</div></div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:60px 0 34px;text-align:center}
+footer .big{font:900 clamp(44px,10vw,130px)/1 var(--disp)}footer p{color:var(--mu)}
+.social{display:flex;justify-content:center;gap:14px;margin:24px 0}.social a{width:48px;height:48px;padding:0;justify-content:center}
+</style>
+<footer><div class="wrap">
+  <div class="big">BADAL KHANDAIT</div>
+  <p>"Passion. Creativity. Precision."</p>
+  <div class="social" id="social"></div>
+  <p>© <span id="year">2026</span> Badal Khandait. All rights reserved.</p>
+</div></footer>
+
+<style>
+dialog{margin:auto;width:min(920px,94vw);max-height:92vh;padding:16px;color:var(--tx);background:#08081a;border:1px solid var(--line);border-radius:22px;box-shadow:0 0 90px rgba(120,80,255,.45)}
+dialog[open]{animation:pop .35s ease-out}@keyframes pop{from{opacity:0;transform:scale(.93)}}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+#stage{display:grid;place-items:center;background:#000;border-radius:12px;overflow:hidden;min-height:200px}
+#stage canvas,#stage video{width:100%;max-height:60vh;display:block;object-fit:contain}
+.ctl{display:flex;align-items:center;gap:14px;margin-top:12px}.ctl input{flex:1;min-width:0;accent-color:var(--cy)}
+dialog h3{font:900 34px var(--disp)}dialog p{color:var(--mu)}
+#toast{position:fixed;left:50%;bottom:24px;translate:-50% 0;z-index:80;padding:12px 20px;border-radius:14px;background:#12122b;border:1px solid var(--cy);width:max-content;max-width:90vw;font-size:14px}#toast:empty{display:none}
+.cur{position:fixed;left:0;top:0;pointer-events:none;z-index:99;border-radius:50%;display:none}
+#dot{width:7px;height:7px;margin:-3.5px;background:var(--cy)}#ring{width:36px;height:36px;margin:-18px;border:1.5px solid var(--vio);transition:width .2s,height .2s,margin .2s,background .2s}
+#ring.big{width:60px;height:60px;margin:-30px;background:rgba(155,92,255,.18)}
+@media(hover:hover) and (pointer:fine){.cc .cur{display:block}.cc,.cc a,.cc button,.cc .tracks{cursor:none}}
+</style>
+<dialog id="modal" aria-labelledby="mt">
+  <div id="stage"></div>
+  <div class="ctl" id="ctl"><button class="btn" id="pp">Pause</button><input id="seek" type="range" min="0" max="10" step="0.01" value="0" aria-label="Seek"></div>
+  <div class="ctl" style="justify-content:space-between;flex-wrap:wrap"><div><h3 id="mt"></h3><p id="mn"></p></div><div><a class="btn" id="ml" target="_blank" rel="noopener">Full edit</a> <button class="btn main" id="close">Close</button></div></div>
+</dialog>
+<div id="toast" role="status"></div>
+<div class="cur" id="ring"></div><div class="cur" id="dot"></div>
+
+<script src="config.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S=window.SITE||{contact:{},projects:[]},calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const CATS={cinematic:'Cinematic Video Editing',motion:'Motion Graphics',typography:'Typography Editing',reels:'Reels & Shorts',vfx:'Creative Visual Effects'};
+let toastT;const toast=m=>{const t=$('#toast');($('#modal').open?$('#modal'):document.body).append(t);t.textContent=m;clearTimeout(toastT);toastT=setTimeout(()=>t.textContent='',3500)};
+
+/* name reveal */
+let n=0;$$('h1 span').forEach(s=>s.innerHTML=[...s.textContent].map(c=>`<b style="animation-delay:${n++*.055}s">${c}</b>`).join(''));
+
+/* keep the name inside the screen, whatever font loads */
+const h1=$('h1'),fit=()=>{h1.style.fontSize='';const w=Math.max(...$$('h1 span').map(s=>s.scrollWidth));if(w>h1.clientWidth)h1.style.fontSize=parseFloat(getComputedStyle(h1).fontSize)*h1.clientWidth/w*.99+'px'};
+fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
+
+/* navigation */
+const menu=$('#menu'),burger=$('#burger');
+const setMenu=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)};
+burger.onclick=()=>setMenu(!menu.classList.contains('open'));
+addEventListener('keydown',e=>e.key==='Escape'&&setMenu(false));
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();setMenu(false);
+ const w=$('#wipe');w.classList.remove('go');void w.offsetWidth;if(!calm)w.classList.add('go');
+ setTimeout(()=>t.scrollIntoView({behavior:calm?'auto':'smooth'}),calm?0:220)});
+const spy=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&$$('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))),{rootMargin:'-45% 0px -50%'});
+$$('section').forEach(s=>spy.observe(s));
+addEventListener('scroll',()=>$('#prog').style.transform=`scaleX(${scrollY/Math.max(1,document.body.scrollHeight-innerHeight)})`,{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(e=>io.observe(e));
+
+/* demo animations (shown until you add your own videos) */
+function art(c,type,t){const x=c.getContext('2d'),w=c.width,h=c.height,u=Math.min(w,h);
+ const grad=(a,b)=>{const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,a);g.addColorStop(1,b);return g};
+ const glow=(px,py,r,col)=>{const g=x.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,col);g.addColorStop(1,'transparent');x.fillStyle=g;x.fillRect(px-r,py-r,r*2,r*2)};
+ x.globalCompositeOperation='source-over';x.fillStyle=grad('#090820','#000');x.fillRect(0,0,w,h);
+ if(type==='cinematic'){x.fillStyle=grad('#170c3d','#e0668f');x.fillRect(0,0,w,h);const sx=w*(.62+.06*Math.sin(t*.4));glow(sx,h*.52,u*.6,'rgba(255,190,120,.9)');x.fillStyle='#ffe2b8';x.beginPath();x.arc(sx,h*.52,u*.13,0,7);x.fill();
+  [['#3c2466',.62,.12,8],['#1d123c',.72,.1,18],['#07050f',.84,.07,34]].forEach(([col,y,a,v],i)=>{x.fillStyle=col;x.beginPath();x.moveTo(0,h);for(let p=0;p<=w+12;p+=12){const q=(p+t*v)/w*6+i*2;x.lineTo(p,h*y-h*a*(Math.sin(q)+.5*Math.sin(q*2.7)))}x.lineTo(w,h);x.fill()});
+  x.fillStyle='#000';x.fillRect(0,0,w,h*.09);x.fillRect(0,h*.91,w,h*.09)}
+ if(type==='motion'){glow(w/2,h/2,u*.7,'rgba(59,107,255,.45)');x.save();x.translate(w/2,h/2);for(let i=0;i<6;i++){x.save();x.rotate(t*(i%2?.5:-.35)+i);const s=u*(.09+i*.065)*(1+.06*Math.sin(t*3+i));x.strokeStyle=['#22e4ff','#3b6bff','#9b5cff'][i%3];x.lineWidth=u*.008;x.strokeRect(-s,-s,s*2,s*2);x.fillStyle='#fff';x.beginPath();x.arc(s,s,u*.013,0,7);x.fill();x.restore()}x.restore()}
+ if(type==='typography'){const words=['CUT','ON THE','BEAT','MAKE IT','MOVE'],k=Math.floor(t*1.6)%5,f=(t*1.6)%1,z=1+.6*Math.pow(1-Math.min(1,f*3),3);glow(w/2,h/2,u*.8,k%2?'rgba(34,228,255,.35)':'rgba(155,92,255,.45)');x.save();x.translate(w/2,h/2);x.scale(z,z);x.textAlign='center';x.textBaseline='middle';x.font=`900 ${Math.min(u*.34,w*.21)}px "Big Shoulders Display",Impact,sans-serif`;x.fillStyle='#22e4ff';x.fillText(words[k],-u*.015*z,0);x.fillStyle='#9b5cff';x.fillText(words[k],u*.015*z,0);x.fillStyle='#fff';x.fillText(words[k],0,0);x.restore()}
+ if(type==='reels'){const beat=Math.pow(1-(t*2)%1,2),pw=Math.min(w*.7,h*.5),ph=h*.86,px=(w-pw)/2,py=h*.07;glow(w/2,h/2,u*(.6+beat*.25),'rgba(155,92,255,.5)');x.save();x.beginPath();x.rect(px,py,pw,ph);x.clip();x.fillStyle=grad('#1b1668','#05030f');x.fillRect(px,py,pw,ph);glow(w/2,py+ph*.4,pw*(.4+beat*.3),'rgba(34,228,255,.8)');for(let i=0;i<14;i++){const bh=ph*(.04+.2*Math.abs(Math.sin(t*5+i*1.7))*(.4+beat));x.fillStyle=i%2?'#22e4ff':'#9b5cff';x.fillRect(px+i*pw/14+2,py+ph-bh,pw/14-4,bh)}x.restore();x.strokeStyle='rgba(255,255,255,.6)';x.lineWidth=2;x.strokeRect(px,py,pw,ph)}
+ if(type==='vfx'){x.globalCompositeOperation='lighter';glow(w/2,h/2,u*.55,'rgba(90,60,255,.55)');for(let i=0;i<260;i++){const p=(i*.137+t*(.08+(i%7)*.012))%1,a=i*2.4+t*.7+p*4,r=u*(.12+p*.55);x.fillStyle=`hsla(${190+(i%90)},100%,65%,${1-p})`;x.beginPath();x.arc(w/2+Math.cos(a)*r,h/2+Math.sin(a)*r*.62,u*.004+(1-p)*u*.008,0,7);x.fill()}x.strokeStyle='#22e4ff';x.lineWidth=u*.012;x.beginPath();x.ellipse(w/2,h/2,u*.2,u*.125,0,0,7);x.stroke()}
+}
+
+/* portfolio */
+const grid=$('#grid'),live=new Set(),touch=matchMedia('(hover: none)').matches;
+const vis=new IntersectionObserver(es=>es.forEach(e=>{const o=e.target.o;o.seen=e.isIntersecting;if(touch&&!calm)preview(o,o.seen)}),{threshold:.6});
+function preview(o,on){if(o.video){on?o.video.play().catch(()=>{}):o.video.pause()}else if(o.canvas){on?live.add(o):live.delete(o)}}
+S.projects.forEach(p=>{const el=document.createElement('button');el.type='button';el.className='card rv';el.dataset.cat=p.category;const o={p};
+ if(p.video){o.video=Object.assign(document.createElement('video'),{src:p.video,muted:true,loop:true,playsInline:true,preload:'metadata'});if(p.thumbnail)o.video.poster=p.thumbnail;el.append(o.video)}
+ else if(p.thumbnail){el.append(Object.assign(new Image(),{src:p.thumbnail,alt:'',loading:'lazy'}))}
+ else{o.canvas=Object.assign(document.createElement('canvas'),{width:800,height:600});el.append(o.canvas)}
+ el.insertAdjacentHTML('beforeend','<span class="info"><span><h3></h3><small></small></span><span class="play"></span></span>');
+ el.querySelector('h3').textContent=p.title;el.querySelector('small').textContent=CATS[p.category]||p.category;
+ el.onpointerenter=e=>e.pointerType==='mouse'&&preview(o,true);el.onpointerleave=e=>e.pointerType==='mouse'&&preview(o,false);
+ el.onfocus=()=>preview(o,true);el.onblur=()=>preview(o,false);
+ el.onpointermove=e=>{if(e.pointerType!=='mouse'||calm)return;const r=el.getBoundingClientRect();el.style.transform=`perspective(900px) rotateX(${-((e.clientY-r.top)/r.height-.5)*4}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*4}deg)`};
+ el.addEventListener('pointerleave',()=>el.style.transform='');
+ el.onclick=()=>open(p);el.o=o;grid.append(el);vis.observe(el);io.observe(el)});
+function paint(){$$('.card').forEach((el,i)=>{const c=el.o.canvas;if(!c)return;const r=el.getBoundingClientRect();if(r.width){c.width=Math.round(r.width);c.height=Math.round(r.height)}art(c,el.o.p.demo,1.3+i)})}
+paint();addEventListener('resize',paint);document.fonts&&document.fonts.ready.then(paint);
+['all',...Object.keys(CATS)].forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k==='all'?'All work':CATS[k];b.setAttribute('aria-pressed',k==='all');
+ b.onclick=()=>{$$('#filters button').forEach(q=>q.setAttribute('aria-pressed',q===b));$$('.card').forEach(c=>{c.hidden=k!=='all'&&c.dataset.cat!==k;c.style.display=c.hidden?'none':'';c.style.gridColumn=k==='all'?'':'1/-1';c.classList.add('in')});paint()};$('#filters').append(b)});
+
+/* video preview window */
+const modal=$('#modal'),pp=$('#pp'),seek=$('#seek');let m=null;
+function open(p){const st=$('#stage');st.innerHTML='';$('#mt').textContent=p.title;$('#mn').textContent=p.note||'';
+ $('#ml').hidden=!p.link;$('#ml').style.display=p.link?'':'none';if(p.link)$('#ml').href=p.link;
+ $$('.card').forEach(c=>preview(c.o,false));
+ if(p.video){const v=Object.assign(document.createElement('video'),{src:p.video,controls:true,autoplay:true,playsInline:true});v.onerror=()=>toast('Video not found: '+p.video);st.append(v);$('#ctl').style.display='none';m=null}
+ else{const tall=p.demo==='reels',c=Object.assign(document.createElement('canvas'),{width:tall?540:960,height:tall?960:540});st.append(c);$('#ctl').style.display='';m={c,demo:p.demo,t:0,on:true};pp.textContent='Pause';art(c,m.demo,0)}
+ modal.showModal();document.body.append($('#ring'),$('#dot'));modal.append($('#ring'),$('#dot'))}
+pp.onclick=()=>{m.on=!m.on;pp.textContent=m.on?'Pause':'Play'};
+seek.oninput=()=>{m.t=+seek.value;art(m.c,m.demo,m.t)};
+$('#close').onclick=()=>modal.close();modal.onclick=e=>e.target===modal&&modal.close();
+modal.addEventListener('close',()=>{$('#stage').innerHTML='';m=null;document.body.append($('#ring'),$('#dot'));if(touch&&!calm)$$('.card').forEach(c=>c.o.seen&&preview(c.o,true))});
+
+/* contact links */
+const c=S.contact,ph=/your_username|example\.com|0000000/;
+const url={instagram:c.instagram,email:'mailto:'+c.email,whatsapp:'https://wa.me/'+c.whatsapp};
+$$('[data-c]').forEach(a=>{const k=a.dataset.c;a.href=url[k];if(k!=='email'){a.target='_blank';a.rel='noopener'}});
+$$('[data-c]').forEach(a=>{const s=a.cloneNode(true);s.className='btn';s.lastChild.remove();s.setAttribute('aria-label',a.dataset.c);$('#social').append(s)});
+$$('[data-c]').forEach(a=>a.addEventListener('click',e=>{if(ph.test(c[a.dataset.c]||'')){e.preventDefault();toast('Placeholder link. Add your real '+a.dataset.c+' details in config.js.')}}));
+$('#mail').textContent=c.email;$('#copy').onclick=()=>navigator.clipboard.writeText(c.email).then(()=>toast('Email copied')).catch(()=>toast('Press and hold the address to copy it'));
+$('#year').textContent=new Date().getFullYear();
+
+/* service card spotlight */
+$$('.svc article').forEach(a=>a.onpointermove=e=>{const r=a.getBoundingClientRect();a.style.setProperty('--x',e.clientX-r.left+'px');a.style.setProperty('--y',e.clientY-r.top+'px')});
+
+/* custom cursor */
+let mx=0,my=0,rx=0,ry=0;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX;my=e.clientY;document.documentElement.classList.add('cc');$('#dot').style.transform=`translate(${mx}px,${my}px)`;$('#ring').classList.toggle('big',!!e.target.closest('a,button,input,.tracks'))});
+
+/* timeline + light streaks */
+const wave=$('#wave');for(let i=0;i<90;i++){const b=document.createElement('i');b.style.height=20+80*Math.abs(Math.sin(i*.7)*Math.cos(i*.23))+'%';wave.append(b)}
+const tracks=$('#tracks');let play=calm?.3:0,drag=false;
+const scrub=e=>{const r=tracks.getBoundingClientRect();play=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))};
+tracks.onpointerdown=e=>{drag=true;tracks.setPointerCapture(e.pointerId);scrub(e)};tracks.onpointermove=e=>drag&&scrub(e);tracks.onpointerup=tracks.onpointercancel=()=>drag=false;
+const bg=$('#streaks'),bx=bg.getContext('2d');
+const size=()=>{bg.width=bg.clientWidth;bg.height=bg.clientHeight};size();addEventListener('resize',()=>{size();calm&&streaks(3)});
+function streaks(t){const w=bg.width,h=bg.height;bx.clearRect(0,0,w,h);
+ [[.85,.2,'59,107,255'],[.6,.75,'155,92,255'],[.05,.05,'34,228,255']].forEach(([a,b,col],i)=>{const g=bx.createRadialGradient(w*a,h*b,0,w*a,h*b,Math.max(w,h)*.45);g.addColorStop(0,`rgba(${col},${.2-i*.03})`);g.addColorStop(1,`rgba(${col},0)`);bx.fillStyle=g;bx.fillRect(0,0,w,h)});
+ for(let i=0;i<9;i++){const len=w*(.18+(i%3)*.1),px=((i*.31+t*(.025+(i%4)*.012))%1)*(w+len*2)-len,py=h*((i*.173)%1)-px*.12;const g=bx.createLinearGradient(px-len,0,px,0);g.addColorStop(0,'transparent');g.addColorStop(1,['#22e4ff','#3b6bff','#9b5cff'][i%3]);bx.strokeStyle=g;bx.lineWidth=1+i%2;bx.globalAlpha=.55;bx.beginPath();bx.moveTo(px-len,py+len*.12);bx.lineTo(px,py);bx.stroke();bx.globalAlpha=1}}
+const tc=$('#tc'),head=$('#head'),two=v=>String(Math.floor(v)).padStart(2,'0');
+const showHead=()=>{head.style.left=`calc(${play*100}% - 1px)`;const s=play*30;tc.textContent=`00:00:${two(s)}:${two(s%1*24)}`};
+let last=0;function loop(now){const dt=Math.min(.05,(now-last)/1000||0);last=now;const t=now/1000;
+ if(scrollY<innerHeight){if(!calm)streaks(t);if(!drag&&!calm)play=(play+dt/30)%1;showHead()}
+ live.forEach(o=>art(o.canvas,o.p.demo,t));
+ if(m&&m.on){m.t=(m.t+dt)%10;seek.value=m.t;art(m.c,m.demo,m.t)}
+ rx+=(mx-rx)*.18;ry+=(my-ry)*.18;$('#ring').style.transform=`translate(${rx}px,${ry}px)`;
+ requestAnimationFrame(loop)}
+streaks(3);showHead();requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
